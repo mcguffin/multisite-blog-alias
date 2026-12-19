@@ -366,12 +366,6 @@ class AliasDomain extends Core\Singleton {
 	 * default: 0
 	 * ---
 	 *
-	 * [--quiet]
-	 * : be quiet
-	 * ---
-	 * default: 0
-	 * ---
-	 *
 	 * [--report]
 	 * : Print redirect report
 	 * ---
